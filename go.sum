@@ -8,6 +8,8 @@ github.com/go-directory/common v0.0.0-20261123085328-8b6ea51b806d h1:IfnXmCf8Vbo
 github.com/go-directory/common v0.0.0-20261123085328-8b6ea51b806d/go.mod h1:PFlbjODkcvDFXO8FZU+WFvq4ThT7cErjxdY6VrAol74=
 github.com/go-directory/common v0.0.0-20261130045729-5cb0457b6100 h1:UhqIIWn3eXY6Soy5zggDliBA+mCBj8wPu3L58Dmx8Os=
 github.com/go-directory/common v0.0.0-20261130045729-5cb0457b6100/go.mod h1:PFlbjODkcvDFXO8FZU+WFvq4ThT7cErjxdY6VrAol74=
+github.com/go-directory/common v0.0.0-20261206040315-45fb455a1ab1 h1:zzmSHbzv0wJ+x9eY1ABsJK8MNCRm9xQfc3eueOhOWN8=
+github.com/go-directory/common v0.0.0-20261206040315-45fb455a1ab1/go.mod h1:PFlbjODkcvDFXO8FZU+WFvq4ThT7cErjxdY6VrAol74=
 github.com/go-directory/encoding v0.0.0-20261015063109-52bfbd1e4011 h1:A1alVnROVrZf6LdsyUctZI1kaiGN3YZU8ujBE/Nb/+0=
 github.com/go-directory/encoding v0.0.0-20261015063109-52bfbd1e4011/go.mod h1:CbGTrNCfq1900o2HjDX7796Lr+UkCRS29cgZsf1r3Yo=
 github.com/go-directory/encoding v0.0.0-20261019062442-b8834f4360e7 h1:F93H2UHCUPwkQQwyyJQ30NF8tWUSVLVlXXzPohQkqJ0=
@@ -18,6 +20,8 @@ github.com/go-directory/encoding v0.0.0-20261124050941-e3f7802f3355 h1:rUOqPiec2
 github.com/go-directory/encoding v0.0.0-20261124050941-e3f7802f3355/go.mod h1:T8dvoO+bFlYLluurCjbDGSvJaa52AoQFwH/uZIx1ZcY=
 github.com/go-directory/encoding v0.0.0-20261130085311-264f6fcae936 h1:TXv0KbVn3PM60JwMekJhrdx4PmV/VViOhXpfpW7ZPQg=
 github.com/go-directory/encoding v0.0.0-20261130085311-264f6fcae936/go.mod h1:b9ePIlmzXA20mbKvx0HtneWMteLjGYrckVa+TadgMCU=
+github.com/go-directory/encoding v0.0.0-20261206044139-c0af33efe1af h1:kUq9URoZIjWzUa7SWvf7Vi6OJoBaPdVM0cmvEwfn53s=
+github.com/go-directory/encoding v0.0.0-20261206044139-c0af33efe1af/go.mod h1:TBlivoMY6yrCac9VcKgIoOQ4QITLil/0EfSvBHna7j8=
 github.com/go-directory/protocol v0.0.0-20261017000412-6905956568b5 h1:iVnI+um+Sn8ln2p5SH6o57Np7gJ92mFukrYC51QtJE0=
 github.com/go-directory/protocol v0.0.0-20261017000412-6905956568b5/go.mod h1:zJM6Uh35gKhI55PO4RWxaGczfceMpQi8kKfrQQ9ol/U=
 github.com/go-directory/protocol v0.0.0-20261017091634-447280fbf4f2 h1:gTdhoQ217TmHgYMWtt5VEpTkkhE10FrcVbCNbzbZgUE=
@@ -30,6 +34,8 @@ github.com/go-directory/protocol v0.0.0-20261124055427-09241f59401c h1:BdyfcXsQW
 github.com/go-directory/protocol v0.0.0-20261124055427-09241f59401c/go.mod h1:O9HvSnIHEoLnicLMzJbuNDn0LIJmdjUk48Of59zndvY=
 github.com/go-directory/protocol v0.0.0-20261130085626-0637b336f3d0 h1:Ndo7WlcQ/YE2ZTeY3zz50S7dJdKoxBGPZgRE3/nKaJU=
 github.com/go-directory/protocol v0.0.0-20261130085626-0637b336f3d0/go.mod h1:5ceAiba9o5/ZMUjC3HAn1Nxu4dwoedLTHKrOIakty4s=
+github.com/go-directory/protocol v0.0.0-20261206053512-0e8e0313c97a h1:bJkrvDFObuPp7GFmlf3n3qksh+j3MJBin1ggXG/ppVU=
+github.com/go-directory/protocol v0.0.0-20261206053512-0e8e0313c97a/go.mod h1:XZDQGc0MqQHiN1L64L3nNvSGcX98dAc0uSvg9NrHgwE=
 github.com/go-directory/syntax v0.0.0-20261016235948-e733eba07a71 h1:8Adjx30EbXPCOeFmIlY+az7WhLiw6uEXNfwft6Mg/7g=
 github.com/go-directory/syntax v0.0.0-20261016235948-e733eba07a71/go.mod h1:y2RfrFAAAqzhtvTy47aQjw3UOLAIUnmnt7Sk7Lz7KMM=
 github.com/go-directory/syntax v0.0.0-20261019063121-bddc81f6c6f8 h1:5KWQHg2SKwsj0UFoLOtstOOtFUwt+EJhgr3Exxd9JDI=
@@ -40,3 +46,5 @@ github.com/go-directory/syntax v0.0.0-20261124053216-f95a29800676 h1:saf3Jrf9Wj8
 github.com/go-directory/syntax v0.0.0-20261124053216-f95a29800676/go.mod h1:FluVISHnYK/56Gv075pAESKYUnPRf0q3Z6ltIIYbfOI=
 github.com/go-directory/syntax v0.0.0-20261130085409-db73e8541cae h1:ep3Dm1gLBD1smXJBqM27TxJ9DVNPEtV0Hk2n81RJWkg=
 github.com/go-directory/syntax v0.0.0-20261130085409-db73e8541cae/go.mod h1:4Czt9zZMcNoTaLUWkLRfbHGwtxQhdYVCaRc8KgmCJIE=
+github.com/go-directory/syntax v0.0.0-20261206051956-d57d3590d3c3 h1:teiYhRfUZJQ+Y+ItyhQ2ShInfKorg9pP44ZC4d5h8Jo=
+github.com/go-directory/syntax v0.0.0-20261206051956-d57d3590d3c3/go.mod h1:nKweJS6QEGJdCPW3hhjiZcGcTCZpy6D41ysulN65xoA=
